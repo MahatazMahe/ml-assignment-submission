@@ -1,0 +1,4 @@
+model,best_epoch,val_acc,val_recall,test_acc,pneu_recall,normal_recall,false_alarms,missed,test_auc
+v1 stretched,7,0.973,0.985,0.745,0.997,0.325,158,1,0.9353
+v2 cropped,8,0.97,0.984,0.718,0.987,0.269,171,5,0.8364
+v3 augmented,9,0.973,0.981,0.792,0.995,0.453,128,2,0.961
